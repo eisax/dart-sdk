@@ -46,7 +46,6 @@ win_toolchain
 .vs
 
 # VSCode project files
-.vscode
 .history
 
 # https://github.com/Dart-Code/Dart-Code/issues/1295
@@ -117,3 +116,5 @@ logs/results.json
 .dart_tool/bisect_dart/
 doc/api/
 runtime/tools/heapsnapshot/.dart_tool
+config.bat
+node_modules
