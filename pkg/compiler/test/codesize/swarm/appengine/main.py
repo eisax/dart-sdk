@@ -20,6 +20,8 @@ from oauth2client.client import OAuth2WebServerFlow
 
 import encoder
 
+import utils.transport
+import utils.session
 # TODO(jimhug): Allow client to request desired thumb size.
 THUMB_SIZE = (57, 57)
 READER_API = 'http://www.google.com/reader/api/0'
